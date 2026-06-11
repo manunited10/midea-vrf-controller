@@ -1,0 +1,59 @@
+# inside configuration.yaml:
+
+# -------------------------------------------
+# MQTT
+# -------------------------------------------
+mqtt:
+  # -----------------
+  # MQTT climate
+  # -----------------
+  climate:
+    # Study Room HVAC
+    - name: Study
+      min_temp: 17
+      max_temp: 30
+      precision: 0.5
+      temp_step: 0.5
+      modes: ["off", "cool", "heat", "dry", "fan_only",]
+      fan_modes:              ["auto", "1", "2", "3", "4", "5", "6", "7",]
+      swing_modes:            ["auto", "1", "2", "3", "4", "5",] # vertical
+      swing_horizontal_modes: ["auto", "1", "2", "3", "4", "5",]
+
+    # power_state_topic:                   "midea_ac_vrf/study/state/power"
+      mode_state_topic:                    "midea_ac_vrf/study/state/mode"
+      temperature_state_topic:             "midea_ac_vrf/study/state/temp"
+      fan_mode_state_topic:                "midea_ac_vrf/study/state/fan"
+      swing_horizontal_mode_state_topic:   "midea_ac_vrf/study/state/swing_h"
+      swing_mode_state_topic:              "midea_ac_vrf/study/state/swing_v"
+
+      power_command_topic:                 "midea_ac_vrf/study/cmnd/power"
+      mode_command_topic:                  "midea_ac_vrf/study/cmnd/mode"
+      temperature_command_topic:           "midea_ac_vrf/study/cmnd/temp"
+      fan_mode_command_topic:              "midea_ac_vrf/study/cmnd/fan"
+      swing_horizontal_mode_command_topic: "midea_ac_vrf/study/cmnd/swing_h"
+      swing_mode_command_topic:            "midea_ac_vrf/study/cmnd/swing_v"
+
+    # Master Bedroom HVAC
+    - name: Master
+      min_temp: 17
+      max_temp: 30
+      precision: 0.5
+      temp_step: 0.5
+      modes: ["off", "cool", "heat", "dry", "fan_only",]
+      fan_modes:              ["auto", "1", "2", "3", "4", "5", "6", "7",]
+      swing_modes:            ["auto", "1", "2", "3", "4", "5",] # vertical
+      swing_horizontal_modes: ["auto", "1", "2", "3", "4", "5",]
+
+    # power_state_topic:                   "midea_ac_vrf/master/state/power"
+      mode_state_topic:                    "midea_ac_vrf/master/state/mode"
+      temperature_state_topic:             "midea_ac_vrf/master/state/temp"
+      fan_mode_state_topic:                "midea_ac_vrf/master/state/fan"
+      swing_horizontal_mode_state_topic:   "midea_ac_vrf/master/state/swing_h"
+      swing_mode_state_topic:              "midea_ac_vrf/master/state/swing_v"
+
+      power_command_topic:                 "midea_ac_vrf/master/cmnd/power"
+      mode_command_topic:                  "midea_ac_vrf/master/cmnd/mode"
+      temperature_command_topic:           "midea_ac_vrf/master/cmnd/temp"
+      fan_mode_command_topic:              "midea_ac_vrf/master/cmnd/fan"
+      swing_horizontal_mode_command_topic: "midea_ac_vrf/master/cmnd/swing_h"
+      swing_mode_command_topic:            "midea_ac_vrf/master/cmnd/swing_v"

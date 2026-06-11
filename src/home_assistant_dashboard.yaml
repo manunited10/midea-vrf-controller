@@ -1,0 +1,30 @@
+# dashboard example
+
+  - type: custom:mushroom-climate-card
+    entity: climate.master
+    name: Master Bedroom
+    fill_container: false
+    hvac_modes: [off, heat, cool, dry, fan_only]
+    show_temperature_control: true
+    layout: vertical
+    double_tap_action:
+      action: none
+    tap_action:
+      action: toggle
+    hold_action:
+      action: more-info
+
+
+  - type: custom:mushroom-climate-card
+    entity: climate.master
+    name: Master Bedroom
+    fill_container: false
+    hvac_modes: [off, heat, cool, dry, fan_only]
+    show_temperature_control: true
+    layout: vertical
+    double_tap_action:
+      action: none
+    tap_action:
+      action: toggle
+    hold_action:
+      action: more-info
